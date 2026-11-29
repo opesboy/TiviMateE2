@@ -7,7 +7,8 @@ BASE="https://raw.githubusercontent.com/opesboy/TiviMateE2/main"
 IPK="enigma2-plugin-extensions-tivimatee2_1.0.47_all.ipk"
 DEB="enigma2-plugin-extensions-tivimatee2_1.0.47_all.deb"
 PKG_NAME="enigma2-plugin-extensions-tivimatee2"
-SHA256="fc1840ffb591109adcf476ee03956ca1d734a7f96cdd562fcba5c6dfb2072d3e"
+SHA256_IPK="901e1fda508f89ea9e51111fb09f174cb38ffa794809cef8cc90b5afb2987291"
+SHA256_DEB="1a565e09c3cf0ad416f42b0bfcd4e71ca3770af7538adc2ee34735eb980ca56b"
 NEED_KB=60000
 
 ok()   { echo "[ OK ] $*"; }
@@ -84,9 +85,11 @@ info "Free space: download area $(free_kb "$TMPDIR") kB, receiver flash $FLASH k
 info "Latest version: $VERSION"
 if command -v dpkg >/dev/null 2>&1; then
     MGR="dpkg"; F="$DEB"
+    SHA256="$SHA256_DEB"
     CUR=$(dpkg-query -W -f='${Version}' "$PKG_NAME" 2>/dev/null)
 else
     MGR="opkg"; F="$IPK"
+    SHA256="$SHA256_IPK"
     CUR=$(opkg status "$PKG_NAME" 2>/dev/null | awk '/^Version:/ {print $2}')
 fi
 if [ -n "$CUR" ]; then info "Installed version: $CUR"; else info "Installed version: none"; fi
