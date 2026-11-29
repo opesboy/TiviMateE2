@@ -5,11 +5,11 @@
   "packages": {
     "ipk": {
       "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.47_all.ipk",
-      "sha256": "fc1840ffb591109adcf476ee03956ca1d734a7f96cdd562fcba5c6dfb2072d3e"
+      "sha256": "901e1fda508f89ea9e51111fb09f174cb38ffa794809cef8cc90b5afb2987291"
     },
     "deb": {
       "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.47_all.deb",
-      "sha256": "fc1840ffb591109adcf476ee03956ca1d734a7f96cdd562fcba5c6dfb2072d3e"
+      "sha256": "1a565e09c3cf0ad416f42b0bfcd4e71ca3770af7538adc2ee34735eb980ca56b"
     }
   }
 }
