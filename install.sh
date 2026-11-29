@@ -1,13 +1,13 @@
 #!/bin/sh
-# TiviMateE2 Installer - Version 1.0.46-r155 (Python 3 + Python 2.7)
+# TiviMateE2 Installer - Version 1.0.47-r156 (Python 3 + Python 2.7)
 # wget -q --no-check-certificate "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/install.sh" -O - | /bin/sh
 
-VERSION="1.0.46-r155"
+VERSION="1.0.47-r156"
 BASE="https://raw.githubusercontent.com/opesboy/TiviMateE2/main"
-IPK="enigma2-plugin-extensions-tivimatee2_1.0.46_all.ipk"
-DEB="enigma2-plugin-extensions-tivimatee2_1.0.46_all.deb"
+IPK="enigma2-plugin-extensions-tivimatee2_1.0.47_all.ipk"
+DEB="enigma2-plugin-extensions-tivimatee2_1.0.47_all.deb"
 PKG_NAME="enigma2-plugin-extensions-tivimatee2"
-SHA256="bb64dd5fcc77b4746188326155978ae9e627ca951292fd6b493f44aa27751c5e"
+SHA256="fc1840ffb591109adcf476ee03956ca1d734a7f96cdd562fcba5c6dfb2072d3e"
 NEED_KB=60000
 
 ok()   { echo "[ OK ] $*"; }
@@ -33,7 +33,7 @@ cat <<'BANNER'
                       |_______||_______|
 
                 TiviMate E2 - online installer
-                 Version 1.0.46-r155
+                 Version 1.0.47-r156
      -------------------------------------------------------------
 BANNER
 echo "--------------------------------------------"
