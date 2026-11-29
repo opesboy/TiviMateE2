@@ -1,15 +1,15 @@
 {
-  "revision": 155,
-  "version": "1.0.46",
-  "notes": "TiviMateE2 1.0.46-r155 - Three subtitle search engines: TiviMate Subtitles, SubsSupport and SubsSupportPro, with All Sources aggregation in the original TiviMate interface. Improved Web Access startup. Python 3 and Python 2.7; external subtitle engines require compatible installations.",
+  "revision": 156,
+  "version": "1.0.47",
+  "notes": "TiviMateE2 1.0.47-r156 - Redesigned mobile Web interface with Terminal, FTP, package installation, receiver tools, bouquet editing, recording management, screenshots, advanced server tests and stream diagnostics. Improved playback and artwork performance, English InfoBar labels, removed RAM Guard and retired temporary diagnostic logs. Universal Boot Manager with native MultiBoot support, NeoBoot image selection and native boot action, OpenMultiBoot image discovery and original-menu integration for detected external boot managers. Python 3 and Python 2.7.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.46_all.ipk",
-      "sha256": "bb64dd5fcc77b4746188326155978ae9e627ca951292fd6b493f44aa27751c5e"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.47_all.ipk",
+      "sha256": "fc1840ffb591109adcf476ee03956ca1d734a7f96cdd562fcba5c6dfb2072d3e"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.46_all.deb",
-      "sha256": "bb64dd5fcc77b4746188326155978ae9e627ca951292fd6b493f44aa27751c5e"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.47_all.deb",
+      "sha256": "fc1840ffb591109adcf476ee03956ca1d734a7f96cdd562fcba5c6dfb2072d3e"
     }
   }
 }
