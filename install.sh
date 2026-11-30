@@ -1,15 +1,16 @@
 #!/bin/sh
-# TiviMateE2 Installer - Version 1.0.47-r156 (Python 3 + Python 2.7)
+# TiviMateE2 Installer - Version 1.0.48-r157 (Python 3 + Python 2.7)
 # wget -q --no-check-certificate "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/install.sh" -O - | /bin/sh
 
-VERSION="1.0.47-r156"
+VERSION="1.0.48-r157"
 BASE="https://raw.githubusercontent.com/opesboy/TiviMateE2/main"
-IPK="enigma2-plugin-extensions-tivimatee2_1.0.47_all.ipk"
-DEB="enigma2-plugin-extensions-tivimatee2_1.0.47_all.deb"
+IPK="enigma2-plugin-extensions-tivimatee2_1.0.48_all.ipk"
+DEB="enigma2-plugin-extensions-tivimatee2_1.0.48_all.deb"
 PKG_NAME="enigma2-plugin-extensions-tivimatee2"
-SHA256_IPK="901e1fda508f89ea9e51111fb09f174cb38ffa794809cef8cc90b5afb2987291"
-SHA256_DEB="1a565e09c3cf0ad416f42b0bfcd4e71ca3770af7538adc2ee34735eb980ca56b"
+SHA256_IPK="7571b66024a52254b85528a26fb79d623e726decc230b8605633d010f3cba40b"
+SHA256_DEB="bffb44f0ee8449dacfe757de6f843daa8ad6ee65dd7b551ec7f438c1de0de07d"
 NEED_KB=60000
+UPGRADE_NEED_KB=30000
 
 ok()   { echo "[ OK ] $*"; }
 info() { echo "[ .. ] $*"; }
@@ -34,7 +35,7 @@ cat <<'BANNER'
                       |_______||_______|
 
                 TiviMate E2 - online installer
-                 Version 1.0.47-r156
+                 Version 1.0.48-r157
      -------------------------------------------------------------
 BANNER
 echo "--------------------------------------------"
@@ -69,6 +70,26 @@ case "$PY" in
 esac
 ok "Python: $PY"
 
+# ---- versions --------------------------------------------------------------
+info "Latest version: $VERSION"
+if command -v dpkg >/dev/null 2>&1; then
+    MGR="dpkg"; F="$DEB"; SHA256="$SHA256_DEB"
+    CUR=$(dpkg-query -W -f='${Version}' "$PKG_NAME" 2>/dev/null)
+    STATUS=$(dpkg-query -W -f='${Status}' "$PKG_NAME" 2>/dev/null)
+    [ "$STATUS" = "install ok installed" ] || CUR=""
+elif command -v opkg >/dev/null 2>&1; then
+    MGR="opkg"; F="$IPK"; SHA256="$SHA256_IPK"
+    CUR=$(opkg status "$PKG_NAME" 2>/dev/null | awk '/^Version:/ {v=$2} /^Status: .* installed$/ {installed=1} END {if(installed) print v}')
+else
+    fail "No supported package manager found"
+fi
+if [ -n "$CUR" ]; then
+    info "Installed version: $CUR"
+    NEED_KB="$UPGRADE_NEED_KB"
+else
+    info "Installed version: none"
+fi
+
 # ---- free space ------------------------------------------------------------
 free_kb() { df -k "$1" 2>/dev/null | awk 'NR>1 {v=$(NF-2)} END {print v+0}'; }
 TMPDIR=""
@@ -80,19 +101,6 @@ done
 FLASH=$(free_kb /usr)
 info "Free space: download area $(free_kb "$TMPDIR") kB, receiver flash $FLASH kB"
 [ "$FLASH" -ge "$NEED_KB" ] || fail "Receiver flash needs at least $NEED_KB kB free"
-
-# ---- versions --------------------------------------------------------------
-info "Latest version: $VERSION"
-if command -v dpkg >/dev/null 2>&1; then
-    MGR="dpkg"; F="$DEB"
-    SHA256="$SHA256_DEB"
-    CUR=$(dpkg-query -W -f='${Version}' "$PKG_NAME" 2>/dev/null)
-else
-    MGR="opkg"; F="$IPK"
-    SHA256="$SHA256_IPK"
-    CUR=$(opkg status "$PKG_NAME" 2>/dev/null | awk '/^Version:/ {print $2}')
-fi
-if [ -n "$CUR" ]; then info "Installed version: $CUR"; else info "Installed version: none"; fi
 
 # ---- download --------------------------------------------------------------
 P="$TMPDIR/$F"
@@ -112,9 +120,13 @@ fi
 # ---- install ---------------------------------------------------------------
 info "Installing TiviMate $VERSION ..."
 if [ "$MGR" = "dpkg" ]; then
-    dpkg -i --force-overwrite "$P" >/dev/null 2>&1 || apt-get -f -y install >/dev/null 2>&1 || { rm -f "$P"; fail "Install failed"; }
+    dpkg -i --force-overwrite "$P" || { rm -f "$P"; fail "Install failed"; }
+    INSTALLED=$(dpkg-query -W -f='${Version}|${Status}' "$PKG_NAME" 2>/dev/null)
+    [ "$INSTALLED" = "$VERSION|install ok installed" ] || { rm -f "$P"; fail "Package configuration incomplete"; }
 else
-    opkg install --force-reinstall --force-overwrite "$P" >/dev/null 2>&1 || { rm -f "$P"; fail "Install failed"; }
+    opkg install --force-reinstall --force-overwrite "$P" || { rm -f "$P"; fail "Install failed"; }
+    INSTALLED=$(opkg status "$PKG_NAME" 2>/dev/null | awk '/^Version:/ {v=$2} /^Status: .* installed$/ {installed=1} END {if(installed) print v}')
+    [ "$INSTALLED" = "$VERSION" ] || { rm -f "$P"; fail "Package configuration incomplete"; }
 fi
 rm -f "$P"
 EXT=/usr/lib/enigma2/python/Plugins/Extensions
