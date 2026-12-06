@@ -1,15 +1,15 @@
 {
-  "revision": 159,
-  "version": "1.0.50",
-  "notes": "TiviMateE2 1.0.50-r159 - General improvements and bug fixes. Supports Python 3 and Python 2.7.",
+  "revision": 160,
+  "version": "1.0.51",
+  "notes": "TiviMateE2 1.0.51-r160 - Added TiviSport Web Installer. Supports Python 3 and Python 2.7.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.50_all.ipk",
-      "sha256": "d1c68caabe49b523cb2fc187d0a397e86fd1777f6baaa9ca8469bf45fd8d36e6"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.51_all.ipk",
+      "sha256": "42053b92e942ad89aac4e05feb99fe6ff176ab7953f018477ebcf65eabf8d257"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.50_all.deb",
-      "sha256": "d1c68caabe49b523cb2fc187d0a397e86fd1777f6baaa9ca8469bf45fd8d36e6"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.51_all.deb",
+      "sha256": "42053b92e942ad89aac4e05feb99fe6ff176ab7953f018477ebcf65eabf8d257"
     }
   }
 }
