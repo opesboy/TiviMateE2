@@ -1,12 +1,12 @@
 #!/bin/sh
-# TiviMateE2 Installer - Version 1.0.51-r160 (Python 3 + Python 2.7)
-VERSION='1.0.51-r160'
+# TiviMateE2 Installer - Version 1.0.52-r161 (Python 3 + Python 2.7)
+VERSION='1.0.52-r161'
 BASE='https://raw.githubusercontent.com/opesboy/TiviMateE2/main'
-IPK='enigma2-plugin-extensions-tivimatee2_1.0.51_all.ipk'
-DEB='enigma2-plugin-extensions-tivimatee2_1.0.51_all.deb'
+IPK='enigma2-plugin-extensions-tivimatee2_1.0.52_all.ipk'
+DEB='enigma2-plugin-extensions-tivimatee2_1.0.52_all.deb'
 PKG_NAME='enigma2-plugin-extensions-tivimatee2'
-SHA256_IPK='42053b92e942ad89aac4e05feb99fe6ff176ab7953f018477ebcf65eabf8d257'
-SHA256_DEB='42053b92e942ad89aac4e05feb99fe6ff176ab7953f018477ebcf65eabf8d257'
+SHA256_IPK='cc4c1de26f4d388f465d5f80fd099f2b840f9812ee0fdde01687bb4dc58778bb'
+SHA256_DEB='c286338ed20035bc300a5619bbc15633a5f5c462b6f92ef42922b3152dd03228'
 NEED_KB=60000
 UPGRADE_NEED_KB=30000
 ok() { echo "[ OK ] $*"; }
@@ -22,7 +22,7 @@ cat <<'BANNER'
   |   |  |   |  |     | |   | | ||_|| ||   _   |  |   |  |   |___
   |___|  |___|   |___|  |___| |_|   |_||__| |__| |___|  |_______|
                     TiviMate E2 - online installer
-                         Version 1.0.51-r160
+                         Version 1.0.52-r161
 ----------------------------------------------------------------
 BANNER
 IMAGE=''

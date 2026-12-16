@@ -1,15 +1,15 @@
 {
-  "revision": 160,
-  "version": "1.0.51",
-  "notes": "TiviMateE2 1.0.51-r160 - Added TiviSport Web Installer. Supports Python 3 and Python 2.7.",
+  "revision": 161,
+  "version": "1.0.52",
+  "notes": "TiviMateE2 1.0.52-r161 - Added TiviHome installation and command copying in Web Plugin Center. Fixed the DreamOS timer crash when opening Movies and TV Shows. Supports Python 2.7 and 3.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.51_all.ipk",
-      "sha256": "42053b92e942ad89aac4e05feb99fe6ff176ab7953f018477ebcf65eabf8d257"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.52_all.ipk",
+      "sha256": "cc4c1de26f4d388f465d5f80fd099f2b840f9812ee0fdde01687bb4dc58778bb"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.51_all.deb",
-      "sha256": "42053b92e942ad89aac4e05feb99fe6ff176ab7953f018477ebcf65eabf8d257"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.52_all.deb",
+      "sha256": "c286338ed20035bc300a5619bbc15633a5f5c462b6f92ef42922b3152dd03228"
     }
   }
 }
