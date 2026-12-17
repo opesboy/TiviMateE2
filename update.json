@@ -1,15 +1,15 @@
 {
-  "revision": 163,
-  "version": "1.0.54",
-  "notes": "TiviMateE2 1.0.54-r163 - YouTube trailers now play the way the YouTube plugin does (Full HD on most images, also VTi). Fixed the TiviSport install check in the web page.",
+  "revision": 164,
+  "version": "1.0.55",
+  "notes": "TiviMateE2 1.0.55-r164 - Fixed the trailer picture shown small in the top-left corner on HD (1280x720) skins such as MetrixHD on OpenATV 6.4. YouTube trailers play the way the YouTube plugin does.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.54_all.ipk",
-      "sha256": "919c76c07aaaf5f80f518d22b3b56510d5e2aef479977eef8852b7103640e33e"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.55_all.ipk",
+      "sha256": "4a5b722bfea824f95c60cf916492752a4c3a3827a97438d1e4ba8de102c2f78f"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.54_all.deb",
-      "sha256": "ee70aa514ad0008249f8f1dbfb52e0e8bf6f87f173019e2f1369375f8e56231c"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.55_all.deb",
+      "sha256": "41348430dfcd0613fbe2353cd2ab8892feba657c2fec726b4ac00ae9b8678418"
     }
   }
 }
