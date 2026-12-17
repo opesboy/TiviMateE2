@@ -1,15 +1,15 @@
 {
-  "revision": 161,
-  "version": "1.0.52",
-  "notes": "TiviMateE2 1.0.52-r161 - Added TiviHome installation and command copying in Web Plugin Center. Fixed the DreamOS timer crash when opening Movies and TV Shows. Supports Python 2.7 and 3.",
+  "revision": 162,
+  "version": "1.0.53",
+  "notes": "TiviMateE2 1.0.53-r162 - Fixed the update window crash on Python 2.7 and IPTV-ORG groups disappearing after switching images. Hold Yellow to save a movie or series to Favorites in all poster layouts.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.52_all.ipk",
-      "sha256": "cc4c1de26f4d388f465d5f80fd099f2b840f9812ee0fdde01687bb4dc58778bb"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.53_all.ipk",
+      "sha256": "ceccf5aaef3794c3d1b9c5656423d6fedb977732b074ca3edab36947b26d54bd"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.52_all.deb",
-      "sha256": "c286338ed20035bc300a5619bbc15633a5f5c462b6f92ef42922b3152dd03228"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.53_all.deb",
+      "sha256": "64bbaf77f2cfa65d3814ba3a26b9aea5358e940953d7b48c4bf48a523af0c587"
     }
   }
 }
