@@ -1,15 +1,15 @@
 {
-  "revision": 165,
-  "version": "1.0.56",
-  "notes": "TiviMateE2 1.0.56-r165 - Two new poster pages in the gold Movie Parts look: MARQUEE (20 posters in two rows, gold timeline) and TRIPTYCH (24 posters with the selected title large in the middle), with stars and rating on every poster. Both can be chosen for Movies, TV Shows, packages, GENRE and actor results (ten page designs in PAGE DESIGN). Larger trailer window; trailers on Python 2.7 images. Movie details: title logo centred above the info badges. Series details: title logo at the right of the page. Home catch-up and the Samsung TV Plus / Xiaomi TV+ lists load in the background, so the remote keeps answering. Steadier poster loading in long sessions.",
+  "revision": 166,
+  "version": "1.0.57",
+  "notes": "TiviMateE2 1.0.57-r166 - Two new poster pages in the gold Movie Parts look: MARQUEE (20 posters in two rows, gold timeline) and TRIPTYCH (24 posters with the selected title large in the middle), with stars and rating on every poster. Both can be chosen for Movies, TV Shows, packages, GENRE and actor results (ten page designs in PAGE DESIGN). Trailers on Python 2.7 images. Movie details: title logo centred above the info badges. Series details: title logo at the right of the page. Home catch-up and the Samsung TV Plus / Xiaomi TV+ lists load in the background, so the remote keeps answering. Steadier poster loading in long sessions.",
   "packages": {
     "ipk": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.56_all.ipk",
-      "sha256": "9addd4186ba2f9f8f9b95d288f67eee0b86c90d70e5b51297a6e95dec4b11d8d"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.57_all.ipk",
+      "sha256": "7dadfaf93268bec37bf650e93fc69c309d75832c12a30e879934bed3ec50132c"
     },
     "deb": {
-      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.56_all.deb",
-      "sha256": "b0e9a0aa533e500fd0b9a8947616ebca75f45001dfffee6b2cc96411494509ea"
+      "url": "https://raw.githubusercontent.com/opesboy/TiviMateE2/main/enigma2-plugin-extensions-tivimatee2_1.0.57_all.deb",
+      "sha256": "6383698c1609b38800ba1dce15ac9174e95f4ef1b93748934327ca805cdede05"
     }
   }
 }
